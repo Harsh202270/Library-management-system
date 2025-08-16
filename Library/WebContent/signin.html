@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<style>
+	body
+	{
+		background: url(library.jpg);
+		background-repeat: no-repeat;
+		background-size: cover;
+	}
+	.c
+	{
+		color: rgb(245,9,9);
+		font-weight: 800;
+		font-size: x-large;
+	}
+	input[type=submit]
+	{
+	background-color: #4CAF50;
+	border: none;
+	color: rgb(255, 255, 255);
+	padding: 10px;
+	text-align: center;
+	display: inline-block;
+	font-size: 12px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 12px;
+	}
+	input[type=button]
+	{
+	background-color: #4CAF50;
+	border: none;
+	color: rgb(255, 255, 255);
+	padding: 10px;
+	text-align: center;
+	display: inline-block;
+	font-size: 12px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 12px;
+	}
+</style>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>login</title>
+</head>
+<form name=f method=post action=signin.jsp>
+<body>
+<center>
+<table border=2 cellpadding=5>
+	<tr>
+		<th class="c">First name</th>
+		<th><input type=text placeholder="first name" name=t1></th>
+	</tr>
+	<tr>
+		<th class="c">Last name</th>
+		<th><input type=text placeholder="last name" name=t2></th>
+	</tr>
+	<tr>
+		<th class="c">Input id</th>
+		<th><input type=text name=t3></th>
+	</tr>
+	<tr>
+		<th class="c">Addresh</th>
+		<th><input type=text name=t4></th>
+	</tr>
+	<tr>
+		<th class="c">Pincode</th>
+		<th><input type=text name=t5></th>
+	</tr>
+	<tr>
+		<th class="c">Phone number</th>
+		<th><input type=text placeholder="mobile number" name=t6></th>
+	</tr>
+	<tr>
+		<th class="c">Email id</th>
+		<th><input type=text placeholder=Gmail name=t7></th>
+	</tr>
+	<tr>
+		<th class="c">Create password</th>
+		<th><input type=password placeholder=Password name=t8></th>
+	</tr>
+	<tr>
+		<th class="c">Re-enter password</th>
+		<th><input type=password placeholder=password name=t9></th>
+	</tr>
+	<tr>
+		<th colspan=2>
+			<input type=submit value="Create" name=b1>
+		</th>
+	</tr>
+</table>
+</center>
+</body>
+</form>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<style>
+	body
+	{
+		background: url(library3.jpg);
+		background-repeat: no-repeat;
+		background-size: cover;
+	}
+	.c
+	{
+		color: white;
+		font-weight: 800;
+		font-size: x-large;
+	}
+</style>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<form name=f method=post action=student.jsp>
+<body>
+<center>
+<table border=3>
+	<tr>
+		<th class=c>Student Id</th>
+		<th><input type=text name=t1></th>
+	</tr>
+	<tr>
+		<th class=c>First name</th>
+		<th><input type=text name=t2></th>
+	</tr>
+	<tr>
+		<th class=c>Last name</th>
+		<th><input type=text name=t3></th>
+	</tr>
+	<tr>
+		<th class=c>Course</th>
+		<th><input type=text name=t4></th>
+	</tr>
+	<tr>
+		<th class=c>Year</th>
+		<th><input type=text name=t5></th>
+	</tr>
+	<tr>
+		<th class=c>Contact</th>
+		<th><input type=text name=t6></th>
+	</tr>
+	<tr>
+		<th class=c>Stage</th>
+		<th><input type=text name=t7></th>
+	</tr>
+	<tr>
+		<th class=c>BirthDate</th>
+		<th><input type=text name=t8></th>
+	</tr>
+	<tr>
+		<th class=c>Gender</th>
+		<th><input type=text name=t9></th>
+	</tr>
+	<tr>
+		<th colspan=2>
+			<input type=reset value=New>
+			<input type=submit value=update name=b1>
+			<input type=submit value=Allsearch name=b1>
+			<input type=submit value=Psearch name=b1>
+			<input type=button value=Home onclick=home()>
+		</th>
+	</tr>
+</table>
+</center>
+</body>
+</form>
+</html>
+<script>
+function home()
+{
+	window.open("Menu.html","_self");
+}
+</script>

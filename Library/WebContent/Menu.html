@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<style>
+	body
+	{
+		background: url(pic2.jpeg);
+		background-repeat: no-repeat;
+		background-size: cover;
+	}
+	.c
+	{
+		color: rgb(245,9,9);
+		font-weight: 800;
+		font-size: x-large;
+	}
+	input[type=submit]
+	{
+	background-color: #4CAF50;
+	border: none;
+	color: rgb(255, 255, 255);
+	padding: 10px;
+	text-align: center;
+	display: inline-block;
+	font-size: 12px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 12px;
+	}
+	input[type=button]
+	{
+	background-color: #4CAF50;
+	border: none;
+	color: rgb(255, 255, 255);
+	padding: 10px;
+	text-align: center;
+	display: inline-block;
+	font-size: 12px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 12px;
+	}
+	div{
+	background-color: purpul;
+	border: none;
+	color: white;
+	padding: 10px;
+	text-align: center;
+	display: inline-block;
+	font-size: 12px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 12px;
+	}
+</style>
+<br><br><br><br><br>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+<div class=home><input type=button value="Log out" onclick=home()></div>
+<center>
+<table border=2 cellpadding=5>
+<tr>
+	<th bgcolor=pink class="c">Book</th>
+	<th><input type=button value=Save onclick=book_save()></th>
+	<th><input type=button value=Update onclick=book_update()></th>
+	<th><input type=button value=Delete onclick=book_delete()></th>
+	<form name=f method=post action="book.jsp">
+	<th><input type=submit value="AllSearch" name=b1></th>
+	</form>
+</tr>
+
+<tr>
+	<th bgcolor=pink class="c">Book_Return_Records</th>
+	<th><input type=button value=Save onclick=book_return_records_save()></th>
+	<th><input type=button value=Update onclick=book_return_records_update()></th>
+	<th><input type=button value=Delete onclick=book_return_records_delete()></th>
+	<form name=f method=post action="book.jsp">
+	<th><input type=submit value="AllSearch" name=b1 ></th>
+	</form>
+</tr>
+
+<tr>
+	<th bgcolor=pink class="c">Borrowers_Records</th>
+	<th><input type=button value=Save onclick=borrowers_records_save()></th>
+	<th><input type=button value=Update onclick=borrowers_records_update()></th>
+	<th><input type=button value=Delete onclick=borrowers_records_delete()></th>
+	<form name=f method=post action="borrowers_records.jsp">
+	<th><input type=submit value="AllSearch" name=b1></th>
+	</form>
+</tr>
+
+
+<tr>
+	<th bgcolor=pink class="c">Student</th>
+	<th><input type=button value=Save onclick=student_save()></th>
+	<th><input type=button value=Update onclick=student_update()></th>
+	<th><input type=button value=Delete onclick=student_delete()></th>
+	<form name=f method=post action="student.jsp">
+	<th><input type=submit value="AllSearch" name=b1></th>
+	</form>
+</tr>
+
+
+<tr>
+	<th bgcolor=pink class="c">Users</th>
+	<th><input type=button value=Save onclick=users_save()></th>
+	<th><input type=button value=Update onclick=users_update()></th>
+	<th><input type=button value=Delete onclick=users_delete()></th>
+	<form name=f method=post action="users.jsp">
+	<th><input type=submit value="AllSearch" name=b1></th>
+	</form>
+</tr>
+
+</table>
+
+</body>
+</html>
+<script>
+function book_save()
+{
+	window.open("book.html","_self")
+}
+function book_update()
+{
+	window.open("UpdateBook.html","_self")
+}
+function book_delete()
+{
+	window.open("Deletebook.html","_self")
+}
+
+function book_return_records_save()
+{
+	window.open("BOOK_RETURN_RECORDS.html","_self")
+}
+function book_return_records_update()
+{
+	window.open("UpdateBOOK_RETURN_RECORDS.html","_self")
+}
+function book_return_records_delete()
+{
+	window.open("DeleteBOOK_RETURN_RECORDS.html","_self")
+}
+
+
+function borrowers_records_save()
+{
+	window.open("Borrowers_Records.html","_self")
+}
+function borrowers_records_update()
+{
+	window.open("UpdateBorrowers_Records.html","_self")
+}
+function borrowers_records_delete()
+{
+	window.open("DeleteBorrowers_Records.html","_self")
+}
+
+
+function student_save()
+{
+	window.open("student.html","_self")
+}
+function student_update()
+{
+	window.open("Updatestudent.html","_self")
+}
+function student_delete()
+{
+	window.open("DeleteStudent.html","_self")
+}
+
+
+function users_save()
+{
+	window.open("users.html","_self")
+}
+function users_update()
+{
+	window.open("Updateusers.html","_self")
+}
+function users_delete()
+{
+	window.open("Deleteusers.html","_self")
+}
+
+function home()
+{
+	d=confirm("Are you sure?")
+	if(d==true)
+		window.open("login.html","_self")
+	else
+		alert("You can not out")
+}
+
+
+
+
+</script>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<style>
+	body
+	{
+		background: url(library2.jpg);
+		background-repeat: no-repeat;
+		background-size: cover;
+	}
+	.c
+	{
+		color: red;
+		font-weight: 800;
+		font-size: x-large;
+	}
+</style>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<form name=f method=post action=book.jsp>
+<body>
+<center>
+<table border=3>
+	<tr>
+		<th class=c>Book Id</th>
+		<th><input type=text name=t1></th>
+	</tr>
+	<tr>
+		<th colspan=2>
+			<input type=reset value=New>
+			<input type=submit value=Delete name=b1>
+			<input type=submit value=Allsearch name=b1>
+			<input type=submit value=Psearch name=b1>
+			<input type=button value=Home onclick=home()>
+		</th>
+	</tr>
+</table>
+</center>
+</body>
+</form>
+</html>
+<script>
+function home()
+{
+	window.open("Menu.html","_self");
+}
+</script>
